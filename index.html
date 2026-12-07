@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://pyscript.net/releases/2025.7.3/core.css" />
+    <script type="module" src="https://pyscript.net/releases/2025.7.3/core.js"></script>
+    <title>Working with Python Lists</title>
+    
+    <style>
+        /* Forest Color Palette Variables */
+        :root {
+            --forest-dark: #1E2F23;    /* Deep Moss/Pine Green */
+            --forest-leaf: #3D5A45;    /* Leaf Green */
+            --forest-mist: #F4F7F5;    /* Soft Off-White/Fog */
+            --forest-earth: #4A3B32;   /* Warm Bark Brown */
+            --forest-accent: #D4A373;  /* Autumn Leaf Gold */
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            background-color: var(--forest-mist);
+            color: var(--forest-dark);
+            margin: 0;
+            padding: 0;
+            line-height: 1.6;
+        }
+
+        header {
+            background-color: var(--forest-dark);
+            color: var(--forest-mist);
+            padding: 2rem 1rem;
+            text-align: center;
+            border-bottom: 4px solid var(--forest-accent);
+        }
+
+        header h1 {
+            margin: 0;
+            font-size: 2.5rem;
+            font-weight: 600;
+            letter-spacing: -0.5px;
+        }
+
+        header p {
+            margin: 0.5rem 0 0 0;
+            color: var(--forest-accent);
+            font-size: 1.1rem;
+        }
+
+        main {
+            max-width: 800px;
+            margin: 3rem auto;
+            padding: 0 1.5rem;
+        }
+
+        .card {
+            background-color: #ffffff;
+            border-radius: 8px;
+            padding: 2rem;
+            box-shadow: 0 4px 12px rgba(30, 47, 35, 0.08);
+            border-left: 5px solid var(--forest-leaf);
+        }
+
+        h2 {
+            color: var(--forest-leaf);
+            margin-top: 0;
+        }
+
+        /* Styling for your PyScript output container */
+        #div1 {
+            background-color: #f8fdf9;
+            border: 1px solid #e2ece5;
+            border-radius: 6px;
+            padding: 1rem;
+            margin-top: 1.5rem;
+            font-family: 'Courier New', Courier, monospace;
+            color: var(--forest-earth);
+        }
+
+        footer {
+            text-align: center;
+            padding: 2rem 1rem;
+            color: var(--forest-earth);
+            font-size: 0.9rem;
+            margin-top: 4rem;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Forest Python Workspace</h1>
+        <p>Exploring data structures in nature</p>
+    </header>
+
+    <main>
+        <div class="card">
+            <h2>Python Lists Output</h2>
+            <p>The container below is hooked up to your <code>main.py</code> script. Your PyScript output will render inside this organic canvas element:</p>
+            
+            <!-- Your PyScript target container -->
+            <div id="div1">Loading python output...</div>
+        </div>
+    </main>
+
+    <footer>
+        <p>Built with PyScript & Earthy Tones</p>
+    </footer>
+
+    <!-- PyScript execution -->
+    <py-script src="main.py"></py-script>
+
+</body>
+</html>
